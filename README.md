@@ -157,7 +157,7 @@ A quest may be unsupported, expired, unavailable to your account, or already com
 | 🛠️ **Project** | 666Tool — Discord Quest Auto Claim |
 
 <p align="center">
-  <sub>Made with ❤️ by <a href="https://vonx.xo.je/">vonx and zero Hiếu</a></sub>
+  <sub>Made with ❤️ by <a href="https://vonx.xo.je/">vonx and zero</a></sub>
 </p>
 
 ---
@@ -165,5 +165,3 @@ A quest may be unsupported, expired, unavailable to your account, or already com
 ## 📜 Copyright
 
 Copyright © 2024–2026 **ZoneXVon**. All rights reserved.
-
-See the [LICENSE](./LICENSE) file for details.
