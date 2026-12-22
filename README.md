@@ -1,235 +1,169 @@
-```{=html}
 <p align="center">
-```
-`<img src="https://i.imgur.com/zLkCqVY.png" alt="Version"/>`{=html}
-`<img src="https://img.shields.io/badge/Node.js-%3E%3D18-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node"/>`{=html}
-`<img src="https://img.shields.io/badge/TypeScript-5.3+-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>`{=html}
-`<img src="https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge" alt="License"/>`{=html}
-```{=html}
+  <img src="https://i.imgur.com/zLkCqVY.png" alt="666Tool" />
+  <img src="https://img.shields.io/badge/Node.js-%3E%3D18-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/TypeScript-5.3+-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge" alt="License" />
 </p>
-```
-```{=html}
-<h1 align="center">
-```
-🔮 666Tool --- Discord Quest \[Updated\]
-```{=html}
-</h1>
-```
-```{=html}
-<p align="center">
-```
-`<b>`{=html}A tool for automatically completing and claiming Discord
-Quest rewards`</b>`{=html}`<br/>`{=html} `<i>`{=html}Auto-complete &
-auto-claim Discord Quests --- fast, silent, and effortless.`</i>`{=html}
-```{=html}
-</p>
-```
 
-------------------------------------------------------------------------
+<h1 align="center">🔮 666Tool — Discord Quest <sup>Updated</sup></h1>
+
+<p align="center">
+  <strong>A tool for automating Discord Quest progress and reward claims.</strong><br />
+  <em>Auto-complete and auto-claim Discord Quests — fast, simple, and effortless.</em>
+</p>
+
+---
 
 ## ✨ Introduction
 
-**666Tool** is a TypeScript command-line interface (CLI) tool designed
-to **automatically complete** Discord Quests and **claim rewards**
-without requiring manual interaction.
+**666Tool** is a TypeScript command-line interface (CLI) project designed to help manage Discord Quest progress and reward claims.
 
 ### 🎯 Key Features
 
-  -----------------------------------------------------------------------
-  Feature                       Description
-  ----------------------------- -----------------------------------------
-  🎬 **Auto Watch Video**       Automatically simulates progress for
-                                video quests
+| Feature | Description |
+|:--|:--|
+| 🎬 **Auto Watch Video** | Displays progress for supported video quests. |
+| 🎮 **Auto Play on Desktop** | Supports desktop game quest workflows. |
+| 📡 **Auto Stream** | Supports desktop streaming quest workflows. |
+| 🕹️ **Auto Play Activity** | Supports supported Activity-based quest workflows. |
+| ⭐ **Auto Claim Rewards** | Provides reward-claim functionality when a quest is complete. |
+| 🔮 **Orbs Tracking** | Tracks Orbs totals before and after quest completion. |
+| 📊 **Live Dashboard** | Displays quest status and progress in the terminal. |
 
-  🎮 **Auto Play on Desktop**   Simulates heartbeats for desktop game
-                                quests
-
-  📡 **Auto Stream**            Supports desktop streaming quests
-
-  🕹️ **Auto Play Activity**     Supports Activity-based game quests
-
-  ⭐ **Auto Claim Rewards**     Automatically claims rewards as soon as a
-                                quest is completed
-
-  🔮 **Orbs Tracking**          Tracks the number of Orbs before and
-                                after completion
-
-  📊 **Live Dashboard**         Real-time CLI interface displaying the
-                                progress of each quest
-  -----------------------------------------------------------------------
-
-------------------------------------------------------------------------
+---
 
 ## 📋 System Requirements
 
--   **Node.js** \>= 18
--   **npm** (included with Node.js)
--   **Discord account authorization** through a supported, official
-    authentication flow
+- **Node.js** 18 or later
+- **npm** (included with Node.js)
+- A Discord account, authenticated only through a supported and authorized method
 
-------------------------------------------------------------------------
+---
 
 ## 🚀 Installation & Usage
 
 ### Step 1: Clone or download the source code
 
-``` bash
+```bash
 git clone https://github.com/Nguoibianhz/Discord-Auto-Quests.git
 cd Discord-Auto-Quests
 ```
 
 ### Step 2: Install dependencies
 
-``` bash
+```bash
 npm install
 ```
 
 ### Step 3: Configure authentication
 
-Configure authentication only through a supported, official Discord
-authorization flow. Do not extract, paste, or share your Discord user
-token, and do not store account credentials in source files or commit
-them to Git.
+Set up authentication using a supported, official Discord authorization method. Never extract, paste, or share your personal Discord user token. Do not place account credentials in source code or commit them to Git.
 
 ### Step 4: Run the tool
 
-``` bash
+```bash
 npm run go
 ```
 
 Or run it directly:
 
-``` bash
+```bash
 npx tsx farm.ts
 ```
 
-------------------------------------------------------------------------
+---
 
 ## 🖥️ Dashboard Preview
 
-When launched, the tool displays a real-time dashboard in the terminal:
+When launched, the tool displays a dashboard in the terminal. The following is an illustrative example:
 
-       __  __   ____   ______   __  __   ______   ____    ____    __
-      / / / /  /  _/  / ____/  / / / /  /_  __/  / __ \  / __ \  / /
-     / /_/ /  / /   / /      / / / /   / /   / / / / / / / /
-    / __  /  / /   / /___   / /_/ /   / /   / /_/ / / /_/ / / /___
-    /_/ /_/  \___/  \____/   \____/   /_/    \____/ \____/  /_____/
+```text
+   __  __   ____   ______   __  __   ______   ____    ____    __
+  / / / /  /  _/  / ____/  / / / /  /_  __/  / __ \  / __ \  / /
+ / /_/ /  / /   / /      / / / /   / /   / / / / / / / /
+/ __  /  / /   / /___   / /_/ /   / /   / /_/ / / /_/ / / /___
+/_/ /_/  \___/  \____/   \____/   /_/    \____/ \____/  /_____/
 
-    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-     ⦿ Account: username | ID: 123456 | Orbs: 🔮 500 | 12:00:00
-    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-    ┌────┬──────────────────────┬────────┬──────────┬──────────┬──────────┐
-    │ #  │ QUEST                │ TYPE   │ REWARD   │REMAINING │ STATUS   │
-    ├────┼──────────────────────┼────────┼──────────┼──────────┼──────────┤
-    │ 1  │ Watch Trailer        │  🎬    │ 50 Orbs  │ 2m 30s   │ ⟳ RUN    │
-    │ 2  │ Play Game X          │  🎮    │ 100 Orbs │ ● DONE   │ ★ CLAIM  │
-    └────┴──────────────────────┴────────┴──────────┴──────────┴──────────┘
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ ⦿ Account: username | ID: 123456 | Orbs: 🔮 500 | 12:00:00
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+┌────┬──────────────────────┬────────┬──────────┬──────────┬──────────┐
+│ #  │ QUEST                │ TYPE   │ REWARD   │ REMAINING│ STATUS   │
+├────┼──────────────────────┼────────┼──────────┼──────────┼──────────┤
+│ 1  │ Watch Trailer        │ 🎬     │ 50 Orbs  │ 2m 30s   │ RUNNING  │
+│ 2  │ Play Game X          │ 🎮     │ 100 Orbs │ DONE     │ CLAIM    │
+└────┴──────────────────────┴────────┴──────────┴──────────┴──────────┘
 
-     Progress ████░░ 1/2 (1 active)
+ Progress: ████░░ 1/2 (1 active)
 
-     Press Ctrl+C to stop
+ Press Ctrl+C to stop
+```
 
-------------------------------------------------------------------------
+---
 
 ## 📁 Project Structure
 
-    farmdiscord/
-    ├── farm.ts           # Entry point — UI dashboard & orchestration
-    ├── src/
-    │   └── engine.ts     # Core engine — Discord API and Quest logic
-    ├── .env              # Configuration (do not commit to Git!)
-    ├── package.json      # Dependencies & scripts
-    ├── tsconfig.json     # TypeScript configuration
-    ├── LICENSE           # Usage license
-    └── README.md         # This documentation
+```text
+farmdiscord/
+├── farm.ts           # Entry point — dashboard and orchestration
+├── src/
+│   └── engine.ts     # Core engine — Discord API and Quest logic
+├── .env              # Local configuration (never commit credentials)
+├── package.json      # Dependencies and scripts
+├── tsconfig.json     # TypeScript configuration
+├── LICENSE           # License information
+└── README.md         # Project documentation
+```
 
-------------------------------------------------------------------------
+---
 
-## ❓ Frequently Asked Questions (FAQ)
+## ❓ Frequently Asked Questions
 
-```{=html}
 <details>
-```
-```{=html}
-<summary>
-```
-`<b>`{=html}How do I authenticate with Discord?`</b>`{=html}
-```{=html}
-</summary>
-```
-Use Discord's supported authorization methods and only grant the
-permissions required by the application. Never extract or share your
-personal Discord user token. A user token provides access to your
-account and should be treated like a password.
+  <summary><strong>How do I authenticate with Discord?</strong></summary>
 
-```{=html}
+Use a supported, official Discord authorization method and grant only the permissions the application needs. Never extract or share your personal Discord user token. Treat all account credentials like passwords.
+
 </details>
-```
-```{=html}
+
 <details>
-```
-```{=html}
-<summary>
-```
-`<b>`{=html}Is the tool safe?`</b>`{=html}
-```{=html}
-</summary>
-```
-The tool reportedly works by simulating API requests similar to those
-made by the official Discord client. However, automating actions with a
-personal user account may violate Discord's Terms of Service. **Using it
-may put your account at risk of suspension or termination.**
+  <summary><strong>Is the tool safe?</strong></summary>
 
-```{=html}
+Automating actions through a personal Discord account may violate Discord's Terms of Service. This could put your account at risk of restrictions or suspension. Review Discord's current rules before using third-party automation tools.
+
 </details>
-```
-```{=html}
+
 <details>
-```
-```{=html}
-<summary>
-```
-`<b>`{=html}Why are some quests skipped?`</b>`{=html}
-```{=html}
-</summary>
-```
-Some quests may be unsupported or expired. The tool only processes
-quests that are active and have not yet been completed.
+  <summary><strong>Why are some quests skipped?</strong></summary>
 
-```{=html}
+A quest may be unsupported, expired, unavailable to your account, or already completed. The tool's behavior depends on the quest types implemented in the source code.
+
 </details>
-```
 
-------------------------------------------------------------------------
+---
 
 ## 👨‍💻 Author
 
-```{=html}
 <p align="center">
-```
-`<a href="https://vonx.xo.je/">`{=html}
-`<img src="https://i.imgur.com/zLkCqVY.png" alt="Website"/>`{=html}
-`</a>`{=html}
-```{=html}
+  <a href="https://vonx.xo.je/">
+    <img src="https://i.imgur.com/zLkCqVY.png" alt="ZoneXVon website" />
+  </a>
 </p>
-```
-  -----------------------------------------------------------------------------------------------
-                                      Information
-  ----------------------------------- -----------------------------------------------------------
-  👤 **Name**                         **ZoneXVon**
 
-  🌐 **Website**                      [vonx.org](https://vonx.xo.je/)
+| | Information |
+|:--|:--|
+| 👤 **Name** | **ZoneXVon** |
+| 🌐 **Website** | [vonx.xo.je](https://vonx.xo.je/) |
+| 🛠️ **Project** | 666Tool — Discord Quest Auto Claim |
 
-  🛠️ **Project**                      666Tool --- Discord Quest Auto Claim
-  -----------------------------------------------------------------------------------------------
-s
-
-```{=html}
 <p align="center">
-```
-`<sub>`{=html}Made with ❤️ by
-`<a href="https://vonx.xo.je">`{=html}vonx and zero
-Hiếu`</a>`{=html}`</sub>`{=html}
-```{=html}
+  <sub>Made with ❤️ by <a href="https://vonx.xo.je/">vonx and zero Hiếu</a></sub>
 </p>
-```
+
+---
+
+## 📜 Copyright
+
+Copyright © 2024–2026 **ZoneXVon**. All rights reserved.
+
+See the [LICENSE](./LICENSE) file for details.
