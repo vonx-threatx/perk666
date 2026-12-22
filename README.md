@@ -45,8 +45,8 @@
 ### Step 1: Clone or download the source code
 
 ```bash
-git clone https://github.com/Nguoibianhz/Discord-Auto-Quests.git
-cd Discord-Auto-Quests
+git clone https://github.com/vonx-threatx/perk666.git
+cd perk666
 ```
 
 ### Step 2: Install dependencies
@@ -108,10 +108,9 @@ farmdiscord/
 ├── farm.ts           # Entry point — dashboard and orchestration
 ├── src/
 │   └── engine.ts     # Core engine — Discord API and Quest logic
-├── .env              # Local configuration (never commit credentials)
+├── .env              # Local configuration 
 ├── package.json      # Dependencies and scripts
 ├── tsconfig.json     # TypeScript configuration
-├── LICENSE           # License information
 └── README.md         # Project documentation
 ```
 
